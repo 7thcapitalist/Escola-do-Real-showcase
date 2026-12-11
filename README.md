@@ -2,7 +2,7 @@
 
 Public showcase for a private production app.
 
-[Open the live app](https://escola-do-real--jcarval2.replit.app/cursos)
+[Download on the App Store](https://apps.apple.com/us/app/escola-do-real/id6837428240)
 
 Escola do Real is a mobile-first financial education app for Brazilians who want to understand money, get organized, and build a healthier relationship with their personal finances.
 
@@ -16,7 +16,7 @@ Escola do Real started as a financial education NGO I co-founded in high school 
 
 I built Escola do Real as a complete education product, not just a software prototype. The project includes the app, the written learning material, and recorded online classes inside the platform.
 
-The app is currently awaiting App Store approval.
+The app is available on the App Store.
 
 ## What I Built
 
@@ -60,9 +60,8 @@ The goal is to make financial education feel direct, useful, and accessible inst
 
 ## Status
 
-- Live web preview available
+- Live on the [App Store](https://apps.apple.com/us/app/escola-do-real/id6837428240)
 - Private production repository maintained separately
-- App submitted and awaiting App Store approval
 - Public showcase repository available here
 
 ## Why The Source Code Is Private
